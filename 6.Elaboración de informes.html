@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>6.Elaboración de informes</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="https://kit.fontawesome.com/3d073f64e8.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>GUÍA SGE: </h1>
+        <h1>INSTALACIÓN, CONFIGURACIÓN Y USO </h1>
+    </header>
+    <nav>
+        <div class="menu-button">
+            <p>Menú</p>
+            <button onclick="muestraMenu()">☰</button>
+        </div>
+        <ul class="menu">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="2.Que es un SGE .html">¿Qué es un SGE?</a></li>
+            <li><a href="3.Instalación.html">Instalación</a></li>
+            <li><a href="4.Administración y configuración.html">Administración y configuración</a></li>
+            <li><a href="5.Mecanismos de acceso.html">Mecanismos de acceso</a></li>
+            <li><a href="#">Elaboración de informes</a></li>
+            <li><a href="7.Exportación de información.html">Exportación de información</a></li>
+        </ul>
+    </nav>
+
+
+    <main>
+
+        <h2>ELABORACIÓN DE INFORMES</h2>
+        <p class="texto-marco">Los informes permiten ver el estado de la empresa como por ejemplo ventas del mes, productos
+            más y menos vendidos, clientes nuevos o facturas en cualquier momento.</p>
+
+        <h5>Tipos de informes</h5>
+        <p class="texto-marco">En Dolibarr, se pueden ver los datos, estadísticas e información de cada módulo elegido. Por
+            ejemplo, en productos podremos ver las estadísticas de productos mas vendidos y stock o en facturación los
+            pagos, ingresos y facturas. </p>
+        <div class="permisos">
+            <img src="./IMAGES/informes1.png" alt="">
+            <img src="./IMAGES/informes2.png" alt="">
+
+        </div>
+
+        <h5>Cómo crear un informe</h5>
+        <p class="texto">Para crear un informe es necesario haber creado antes datos (Ejemplo en facturación se haría en 'Nueva factura'): </p>
+        <img src="./IMAGES/factura.png" alt="" class="facturaimg">
+        <p class="texto"  style="margin-left: 300px;"><strong>Pasos:</strong></p>
+        <ol>
+            <li>Seleccionar el módulo del que queremos crear uno</li>
+            <li>Ir al apartado estadísticas</li>
+            <li>Aplicar filtros que sean necesarios</li>
+            <li>Ver resultado en la pantalla</li>
+        </ol>
+        <img src="./IMAGES/factura2.png" alt="" class="facturaimg2" >
+
+        <h5>Para que sirven los informes</h5>
+        <div class="informes">
+        <ul class="listasUL">
+            <li>Saber cantidad de productos vendidos</li>
+            <li>Controlar el stock del almacén</li>
+            <li>Ver si los clientes han pagado y cuánto</li>
+            <li>Comprar ventas de diferentes años</li>
+            <li>Controlar gastos y planificar presupuestos</li>
+        </ul>
+        <img src="./IMAGES/informesimg.jpg" alt="">
+</div>
+
+    </main>
+    <footer>
+        <div>
+            <p>
+                Siguenos para más contenido:
+                <a href="https://facebook.com" target="_blank"> <i class="fa-brands fa-square-facebook"></i></a>
+                <a href="https://twitter.com" target="_blank"> <i class="fa-brands fa-x-twitter"></i></a>
+                <a href="https://instagram.com" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+            </p>
+        </div>
+        <div>
+            <p>Guía creada por: Alba Uréndez Jiménez</p>
+            <p>Versión 1.2026</p>
+            <a href="https://albauj.github.io/" target="_blank"><i class="fa-brands fa-github"></i>Github</a>
+        </div>
+    </footer>
+
+      <script>  /*Codigo Java*/
+
+    function muestraMenu () {
+            let menu = document.querySelector(".menu");
+            menu.classList.toggle("show");
+    }
+</script>
+
+</body>
+
+</html>

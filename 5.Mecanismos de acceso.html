@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>5.Mecanismos de acceso seguro a la información. Roles y privilegios</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="https://kit.fontawesome.com/3d073f64e8.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    
+       <header>
+        <h1 >GUÍA SGE: </h1>
+        <h1 >INSTALACIÓN, CONFIGURACIÓN Y USO </h1>
+    </header>
+    <nav>
+        <div class="menu-button">
+            <p>Menú</p>
+            <button onclick="muestraMenu()">☰</button>
+        </div>
+        <ul class="menu">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="2.Que es un SGE .html">¿Qué es un SGE?</a></li>
+            <li><a href="3.Instalación.html">Instalación</a></li>
+            <li><a href="4.Administración y configuración.html">Administración y configuración</a></li>
+            <li><a href="#">Mecanismos de acceso</a></li>
+            <li><a href="6.Elaboración de informes.html">Elaboración de informes</a></li>
+            <li><a href="7.Exportación de información.html">Exportación de información</a></li>
+        </ul>
+    </nav>
+
+<main>
+    <section><h2>MECANISMOS DE ACCESO SEGURO A LA INFORMACIÓN. ROLES Y PRIVILEGIOS</h2></section>
+
+    <p class="texto-marco">Como en cualquier empresa, no todos los empleados deben tener acceso a la misma información. Un vendedor no debe tener acceso a datos de contabilidad ni el personal de RR.HH acceso a los pedidos de clientes. <br>
+Para ello se usa el <strong> control de acceso </strong> con el que se puede decidir quién puede entrar, qué puede ver y qué puede hacer dentro del programa.</p>
+
+<h5 class="h5pag2">Tipos de permisos en Dolibarr</h5>
+<p class="texto">En Dolibarr hay distintos permisos para cada módulo elegido.</p>
+<div class="permisos">
+<img src="./IMAGES/permisos1.png" alt="">
+<img src="./IMAGES/permisos2.png" alt="">
+<img src="./IMAGES/permisos3.png" alt="">
+<img src="./IMAGES/permisos4.png" alt="">
+</div>
+
+
+<p class="texto-marco">Según los permisos y privilegios que tenga cada usuario, podrán hacer unos trabajos u otros</p>
+
+<div class="usuarios-seguridad">
+<div class="usuarios">
+<h5 style="text-align: center;font-size: larger;">Tipos de usuarios</h5>
+<p class="texto">En Dolibarr hay varios tipos de usuarios:</p>
+<ul class="listasUL"> 
+    <li>Administrador: Acceso y control total</li>
+    <li>Usuario interno: Solo acceso a lo que el Administrador permite</li>
+    <li>Usuario externo: Acceso limitado pensado para clientes y proveedores</li>
+    <li>Usuario básico: Permiso solo de lectura</li>
+</ul>
+</div>
+
+<div class="seguridad">
+<h5 style="text-align: center;font-size: larger;">Prácticas de seguridad</h5>
+<p class="texto">Algunos pasos para mejorar la seguridad son:</p>
+<ul class="listasUL">
+<li>Uso de contraseñas seguras</li>
+<li>No compartir contraseñas entre usuarios</li>
+<li>Desactivar usuarios que ya no trabajen en la empresa</li>
+<li>Dar solo los permisos necesarios</li>
+<li>Crear copias de seguridad regulares</li>
+</ul>
+</div>
+</div>
+<img src="./IMAGES/usuarios.png" alt="" class="usuarioImg">
+
+
+
+
+</main>
+<footer>
+        <div>
+            <p>
+                Siguenos para más contenido:
+                <a href="https://facebook.com" target="_blank"> <i class="fa-brands fa-square-facebook"></i></a>
+                <a href="https://twitter.com" target="_blank"> <i class="fa-brands fa-x-twitter"></i></a>
+                <a href="https://instagram.com" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+            </p>
+        </div>
+        <div>
+            <p>Guía creada por: Alba Uréndez Jiménz</p>
+            <p>Versión 1.2026</p>
+            <a href="https://albauj.github.io/" target="_blank"><i class="fa-brands fa-github"></i>Github</a>
+        </div>
+    </footer>
+
+  <script>  /*Codigo Java*/
+
+    function muestraMenu () {
+            let menu = document.querySelector(".menu");
+            menu.classList.toggle("show");
+    }
+</script>
+
+</body>
+</html>

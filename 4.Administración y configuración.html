@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>4.Administración y configuración</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="https://kit.fontawesome.com/3d073f64e8.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>GUÍA SGE: </h1>
+        <h1>INSTALACIÓN, CONFIGURACIÓN Y USO </h1>
+    </header>
+    <nav>
+        <div class="menu-button">
+            <p>Menú</p>
+            <button onclick="muestraMenu()">☰</button>
+        </div>
+        <ul class="menu">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="2.Que es un SGE .html">¿Qué es un SGE?</a></li>
+            <li><a href="3.Instalación.html">Instalación</a></li>
+            <li><a href="#">Administración y configuración</a></li>
+            <li><a href="5.Mecanismos de acceso.html">Mecanismos de acceso</a></li>
+            <li><a href="6.Elaboración de informes.html">Elaboración de informes</a></li>
+            <li><a href="7.Exportación de información.html">Exportación de información</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>ADMINISTRACIÓN Y CONFIGURACIÓN</h2>
+        </section>
+        <section class="instalacion">
+            <h5>2º Administración y Configuración:</h5>
+            <p>Ahora accederemos al área de configuración de Dolibarr:</p>
+            <div class="pasos">
+                <p class="texto">iniciaremos sesión con la contraseña previamente elegida y nos llevará a la página
+                    principal:</p>
+                <img src="./IMAGES/configuracion1.png" alt="">
+                <p class="texto">En esta página deberíamos de completar la información de nuestra empresa y los módulos,
+                    pero nos centraremos en los módulos.</p>
+                <img src="./IMAGES/configuracion2.png" alt="">
+                <p class="texto">Encontraremos diferentes módulos para recursos humanos, clientes, proveedores,
+                    financieros o para productos:</p>
+                <img src="./IMAGES/configuracion3.png" alt="">
+                <div class="modulos">
+                    <img src="./IMAGES/modulo1.png" alt=""> <img src="./IMAGES/modulo2.png" alt="">
+                    <img src="./IMAGES/modulo3.png" alt=""> <img src="./IMAGES/modulo4.png" alt="">
+                    <img src="./IMAGES/modulo5.png" alt=""> <img src="./IMAGES/modulo6.png" alt="">
+                </div>
+                <p class="texto-marco" style="margin: 15px;">Por ejemplo, al entrar en Productos, veremos como se pueden generar números para cada producto,
+                    plantillas de documentos o configurar los productos por precio de ventas, variaciones de productos o
+                    parámetros para los usuarios.</p>
+                <img src="./IMAGES/moduloProductos1.png" alt="">
+                <img src="./IMAGES/moduloProductos2.png" alt="">
+                <p class="texto">Estos módulos se pueden activar y desactivar según las necesidades.</p>
+                <img src="./IMAGES/modulos.png" alt="">
+                <br>
+                <p class="texto">Un ejemplo de uso puede ser crear un nuevo producto: </p>
+                <div class="pasos-imgJuntas">
+                    <img src="./IMAGES/crearProducto1.png" alt="">
+                    <img src="./IMAGES/crearProducto2.png" alt="">
+                </div>
+                <p class="texto">De esta forma se puede personalizar creando diferentes productos, clientes, o proyectos para tener un
+                    mayor control de la empresa u organización.</p>
+
+
+
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div>
+            <p>
+                Siguenos para más contenido:
+                <a href="https://facebook.com" target="_blank"> <i class="fa-brands fa-square-facebook"></i></a>
+                <a href="https://twitter.com" target="_blank"> <i class="fa-brands fa-x-twitter"></i></a>
+                <a href="https://instagram.com" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+            </p>
+        </div>
+        <div>
+            <p>Guía creada por: Alba Uréndez Jiménez</p>
+            <p>Versión 1.2026</p>
+            <a href="https://albauj.github.io/" target="_blank"><i class="fa-brands fa-github"></i>Github</a>
+        </div>
+    </footer>
+
+  <script>  /*Codigo Java*/
+
+    function muestraMenu () {
+            let menu = document.querySelector(".menu");
+            menu.classList.toggle("show");
+    }
+</script>
+
+
+</body>
+
+</html>

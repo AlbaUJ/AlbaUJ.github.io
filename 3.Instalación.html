@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3.Instalación</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="https://kit.fontawesome.com/3d073f64e8.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>GUÍA SGE: </h1>
+        <h1>INSTALACIÓN, CONFIGURACIÓN Y USO </h1>
+    </header>
+    <nav>
+        <div class="menu-button">
+            <p>Menú</p>
+            <button onclick="muestraMenu()">☰</button>
+        </div>
+        <ul class="menu">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="2.Que es un SGE .html">¿Qué es un SGE?</a></li>
+            <li><a href="#">Instalación</a></li>
+            <li><a href="4.Administración y configuración.html">Administración y configuración</a></li>
+            <li><a href="5.Mecanismos de acceso.html">Mecanismos de acceso</a></li>
+            <li><a href="6.Elaboración de informes.html">Elaboración de informes</a></li>
+            <li><a href="7.Exportación de información.html">Exportación de información</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h2>PASOS PARA LA INSTALACIÓN</h2>
+        <section class="instalacion">
+            <h4>PASOS:</h4>
+            <div class="pasos">
+                <H5>1º Instalar Dolibarr:</H5>
+                <p class="texto">Iremos a la página de <a href="https://wiki.dolibarr.org/index.php/Dolibarr_para_Windows_(DoliWamp)"
+                        target="_blank">Dolibarr Wiki</a> para instalar DoliWamp: </p>
+                <img src="./IMAGES/intalacion1.png" alt="">
+                <p class="texto">Pulsaremos en <strong> 'DoliWamp on sourgeforce':</strong></p>
+                <img src="./IMAGES/instalacion2.png" alt="">
+                <p class="texto">Y descargaremos <strong> DoliWamp-22.0.4.exe</strong>. (DoliWamp es un paquete todo en uno, incluye
+                    Apache, MySQL y PHP)</p>
+                <img src="./IMAGES/instalacion3.png" alt="">
+
+                <div class="pasos-imgJuntas">
+                    <img src="./IMAGES/instalacion4.png" alt="">
+                    <img src="./IMAGES/intalacion5.png" alt="">
+                </div>
+                <p>Cuando se instale y lo abramos, seguiremos los pasos del instalador. <br> Para abrilo una vez
+                    instalado y activo, se puede hacer desde la aplicacion o escribiendo en el buscador. <a
+                        href="http://localhost/dolibarr ">http://localhost/dolibarr</a></p>
+                <div class="pasos-TresimgJuntas">
+                    <img src="./IMAGES/instalacion6.png" alt="">
+                    <img src="./IMAGES/instalacion7.png" alt="">
+                    <img src="./IMAGES/instalacion8.png" alt="">
+                </div>
+                <p>Aceptaremos las pestañas que aparezcan: </p>
+                <div class="pasos-imgJuntas">
+                    <img src="./IMAGES/instalacion9.png" alt="">
+                    <img src="./IMAGES/instalacion10.png" alt="">
+                </div>
+
+                <p>Una vez instalado y abierto veremos esto:</p>
+                <img src="./IMAGES/instalacion 11.png" alt="">
+                <img src="./IMAGES/instalacion12.png" alt="">
+                <p>Al darle a empezar, nos llevará al navegador donde veremos y podremos elegir las rutas donde se
+                    guardan los documentos, información de la base de datos, etc. </p>
+                <img src="./IMAGES/instalacion13.png" alt="">
+                <p>Bajaremos hasta el final de la página y pulsaremos 'Siguiente paso' hasta llegar a la parte para
+                    poner contraseña a la BD.</p>
+                <img src="./IMAGES/instalacion15.png" alt="">
+                <img src="./IMAGES/instalacion16.png" alt="">
+            </div>
+        </section>
+
+    </main>
+    <footer>
+        <div>
+            <p>
+                Siguenos para más contenido:
+                <a href="https://facebook.com" target="_blank"> <i class="fa-brands fa-square-facebook"></i></a>
+                <a href="https://twitter.com" target="_blank"> <i class="fa-brands fa-x-twitter"></i></a>
+                <a href="https://instagram.com" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+            </p>
+        </div>
+        <div>
+            <p>Guía creada por: Alba Uréndez Jiménez</p>
+            <p>Versión 1.2026</p>
+            <a href="https://albauj.github.io/" target="_blank"><i class="fa-brands fa-github"></i>Github</a>
+        </div>
+    </footer>
+
+  <script>  /*Codigo Java*/
+
+    function muestraMenu () {
+            let menu = document.querySelector(".menu");
+            menu.classList.toggle("show");
+    }
+</script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1.Inicio</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="https://kit.fontawesome.com/3d073f64e8.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <header>
+        <h1>GUÍA SGE: </h1>
+        <h1>INSTALACIÓN, CONFIGURACIÓN Y USO </h1>
+    </header>
+    <nav>
+        <div class="menu-button">
+            <p>Menú</p>
+            <button onclick="muestraMenu()">☰</button>
+        </div>
+        <ul class="menu">
+            <li><a href="#">Inicio</a></li>
+            <li><a href="2.Que es un SGE .html">Qué es un SGE</a></li>
+            <li><a href="3.Instalación.html">Instalación</a></li>
+            <li><a href="4.Administración y configuración.html">Administración y configuración</a></li>
+            <li><a href="5.Mecanismos de acceso.html">Mecanismos de acceso</a></li>
+            <li><a href="6.Elaboración de informes.html">Elaboración de informes</a></li>
+            <li><a href="7.Exportación de información.html">Exportación de información</a></li>
+        </ul>
+    </nav>
+    <main >
+        <h4 class="h4pag1">EN QUE CONSISTE ESTA PÁGINA</h4>
+        <p class="texto-marco">En esta página aprenderemos que son los SGE y ERP, como se instalan, administran y configuran para mejorar la
+            eficiencia en Empresas</p>
+<hr>
+
+
+        <div class="tarjetas">
+            <h4>PARTES DE LA GUÍA</h4>
+            <article>
+                <section></section>
+                <section>
+                    <h3>SGE</h3>
+                    <p>Qué es, tipos, características y ejemplos</p>
+                    <a href="2.Que es un SGE .html" class="tarjeta">LEER MÁS</a>
+                </section>
+            </article>
+
+            <article>
+                <section></section>
+                <section>
+                    <h3>Instalación</h3>
+                    <p>Guía para instalar paso a paso el ERP Dolibarr</p>
+                    <a href="3.Instalación.html" class="tarjeta">LEER MÁS</a>
+                </section>
+            </article>
+
+
+            <article>
+                <section></section>
+                <section>
+                    <h3>Administración y configuración</h3>
+                    <p>Como configurar correctamente los ajustes del sistema</p>
+                    <a href="4.Administración y configuración.html" class="tarjeta">LEER MÁS</a>
+                </section>
+            </article>
+
+
+            <article>
+                <section></section>
+                <section>
+                    <h3>Mecanismos de Acceso</h3>
+                    <p>Roles, privilegios y como proteger la información de la empresa</p>
+                    <a href="5.Mecanismos de acceso.html" class="tarjeta">LEER MÁS</a>
+                </section>
+            </article>
+
+
+            <article>
+                <section></section>
+                <section>
+                    <h3>Elaboración de informes</h3>
+                    <p>Como crear informes de ventas, contabilidad y otros departamentos</p>
+                    <a href="6.Elaboración de informes.html" class="tarjeta">LEER MÁS</a>
+                </section>
+            </article>
+
+
+            <article>
+                <section></section>
+                <section>
+                    <h3>Exportación de la información</h3>
+                    <p>Como exportar datos PDF o Excel desde cualquier parte del programa</p>
+                    <a href="7.Exportación de información.html" class="tarjeta">LEER MÁS</a>
+                </section>
+            </article>
+
+
+        </div>
+
+        <div class="requisitos">
+            <h4>REQUISITOS</h4>
+            <p class="texto">Qué es necesario para instalar Dolibarr:</p>
+            <ul class="listasUL" >
+                <li>S.O Windows 7 o superior</li>
+                <li>500 MB de disco libres</li>
+                <li>Base de datos: MySQL</li>
+                <li>Navegador: Chrome, Firefox o Edge</li>
+            </ul>
+        </div>
+    </main>
+
+
+    <footer>
+        <div>
+            <p>
+                Siguenos para más contenido:
+                <a href="https://facebook.com" target="_blank"> <i class="fa-brands fa-square-facebook"></i></a>
+                <a href="https://twitter.com" target="_blank"> <i class="fa-brands fa-x-twitter"></i></a>
+                <a href="https://instagram.com" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+            </p>
+        </div>
+        <div>
+            <p>Guía creada por: Alba Uréndez Jiménez</p>
+            <p>Versión 1.2026</p>
+            <a href="https://albauj.github.io/" target="_blank"><i class="fa-brands fa-github"></i>Github</a>
+        </div>
+    </footer>
+
+    <script>  /*Codigo Java*/
+
+    function muestraMenu () {
+            let menu = document.querySelector(".menu");
+            menu.classList.toggle("show");
+    }
+
+
+</script>
+
+</body>
+
+</html>

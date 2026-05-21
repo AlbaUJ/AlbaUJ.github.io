@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7.Exportación de información</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="https://kit.fontawesome.com/3d073f64e8.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>GUÍA SGE: </h1>
+        <h1>INSTALACIÓN, CONFIGURACIÓN Y USO </h1>
+    </header>
+    <nav>
+        <div class="menu-button">
+            <p>Menú</p>
+            <button onclick="muestraMenu()">☰</button>
+        </div>
+        <ul class="menu">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="2.Que es un SGE .html">¿Qué es un SGE?</a></li>
+            <li><a href="3.Instalación.html">Instalación</a></li>
+            <li><a href="4.Administración y configuración.html">Administración y configuración</a></li>
+            <li><a href="5.Mecanismos de acceso.html">Mecanismos de acceso</a></li>
+            <li><a href="6.Elaboración de informes.html">Elaboración de informes</a></li>
+            <li><a href="#">Exportación de información</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h2>EXPORTACIÓN DE INFORMACIÓN</h2>
+        <h5>Para que sirve exportar la información </h5>
+        <p class="texto-marco">Exportar la información permite guardar los datos en archivos para su uso fuera del SGE,
+            compartirlos o hacer copias de seguridad </p>
+        <p class="texto">Un ejemplo sería exportar un documento de producto pagado:</p>
+        <iframe src="./documentos/factura.pdf" class="pdf"></iframe>
+        <div class="informes">
+            <p class="texto">Otros ejemplos:</p>
+            <ul class="listasUL">
+                <li>Exportar facturas, gastos y ventas en formatos compatibles para los programas de contabilidad</li>
+                <li>Control de inventario como el stock anual, cantidad de ventas realizadas o compras planificadas a
+                    los proveedores</li>
+                <li>Mayor control de datos de clientes y productos si se decide cambiar el programa</li>
+                <li>Análisis ventas con los productos más y menos vendidos para ajustar catálogo de productos</li>
+                <li>Cumplimiento legal al tener datos de IVA y facturación</li>
+                <li>Trazabilidad de los productos para rápida identificacion de lotes dañados</li>
+            </ul>
+        </div>
+        <h5>Como realizar informes en Dolibarr</h5>
+        <p class="texto">Pasos:</p>
+        <div>
+            <ol>
+                <li>Entrar en el módulo del que queremos el informe</li>
+                <li>Acceder al apartado de <strong>estadísticas</strong> </li>
+                <li>Aplicar filtros como la fecha, el cliente o los productos </li>
+                <li>Al aplicarlos, veremos los resultados (dentro del programa)</li>
+            </ol>
+
+        </div>
+
+        <h5>Como realizar exportaciones en Dolibarr</h5>
+        <p class="texto">Pasos:</p>
+        
+            <ol>
+                <li>Ir al apartado de utilidades</li>
+                <li>Una vez dentro veremos a la derecha otro apartado llamado <strong> Importaciones
+                        /Exportaciones</strong></li>
+                <li>Ahí podremos elegir que modulo, datos y orden de los datos queremos</li>
+            </ol>
+            <div class="exportar">
+            <img src="./IMAGES/exportar1.png" alt="">
+            <img src="./IMAGES/exportar2.png" alt="">
+            </div>
+            <div class="exportar-grandes">
+            <img src="./IMAGES/exportar3.png" alt="">
+            <img src="./IMAGES/exportar4.png" alt="">
+        </div>
+        <p class="texto">Ejemplo: <a href="./documentos/export_societe_1 (1).csv" target="_blank">informe Terceros.cvs</a>
+        <h5 >¿Qué veremos en el documento?</h5>
+        <table>
+            <table>
+                <tr>
+                    <th>Nombre</th>
+                    <th>Cliente</th>
+                    <th>Código postal</th>
+                    <th>Provincia</th>
+                    <th>Región</th>
+                    <th>País</th>
+                    <th>Condiciones de pago</th>
+                    <th>Forma de pago</th>
+                </tr>
+                <tr>
+                    <td>Vanguardia Corporate Solutions</td>
+                    <td>323</td>
+                    <td>11001</td>
+                    <td>Cádiz</td>
+                    <td>Andalucía</td>
+                    <td>Spain</td>
+                    <td>60 days</td>
+                    <td>Credit Transfer</td>
+                </tr>
+                <tr>
+                    <td>Noventia</td>
+                    <td>112</td>
+                    <td>05001</td>
+                    <td>Ávila</td>
+                    <td>Castilla y León</td>
+                    <td>Spain</td>
+                    <td>30 days</td>
+                    <td>Check</td>
+                </tr>
+                <tr>
+                    <td>KroMa Digital Systems</td>
+                    <td>374</td>
+                    <td>02001</td>
+                    <td>Albacete</td>
+                    <td>Castilla la Mancha</td>
+                    <td>Spain</td>
+                    <td>10 days</td>
+                    <td>Credit Transfer</td>
+                </tr>
+
+            </table>
+
+        </table>
+        </p>
+
+
+
+        <h5>Formatos</h5>
+        <p class="texto-marco">Además de pdf, la información también se puede exportar en formatos compatible para hojas de
+            cálculo o para transportarlos a otros sistemas de gestión</p>
+        <div class="informes">
+            <ul class="listasUL">
+                <li>texto plano</li>
+                <li>hojas de cálculo</li>
+                <li>CSV (Exportación masiva sin afectar la integridad del sistema)</li>
+            </ul>
+
+        </div>
+
+
+    </main>
+    <footer>
+        <div>
+            <p>
+                Siguenos para más contenido:
+                <a href="https://facebook.com" target="_blank"> <i class="fa-brands fa-square-facebook"></i></a>
+                <a href="https://twitter.com" target="_blank"> <i class="fa-brands fa-x-twitter"></i></a>
+                <a href="https://instagram.com" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+            </p>
+        </div>
+        <div>
+            <p>Guía creada por: Alba Uréndez Jiménez</p>
+            <p>Versión 1.2026</p>
+            <a href="https://albauj.github.io/" target="_blank"><i class="fa-brands fa-github"></i>Github</a>
+        </div>
+    </footer>
+
+      <script>  /*Codigo Java*/
+
+    function muestraMenu () {
+            let menu = document.querySelector(".menu");
+            menu.classList.toggle("show");
+    }
+</script>
+
+</body>
+
+</html>
